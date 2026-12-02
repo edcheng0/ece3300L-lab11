@@ -48,7 +48,7 @@ A Morse key on BTNC is decoded into dots, dashes and gaps, converted to ASCII by
 
 **Demo video:**
 
-[![Demo Video](screenshots/part1_demo_thumbnail.png)](PASTE_VIDEO_LINK_HERE)
+[![Demo Video](screenshots/part1_demo_thumbnail.png)](https://github.com/user-attachments/assets/edf1279b-eeba-44a5-93bd-2a8dd16c8a35)
 
 ## Part 2 – Morse Code Terminal
 
@@ -64,4 +64,4 @@ The FIFO from Part 1 is replaced by a UART running at 9600 baud (`TIMER_FINAL_VA
 
 **Demo video:**
 
-[![Demo Video](screenshots/part2_demo_thumbnail.png)](PASTE_VIDEO_LINK_HERE)
+[![Demo Video](screenshots/part2_demo_thumbnail.png)](https://github.com/user-attachments/assets/9db13b45-5788-438c-97fb-6f9af4978af6)
